@@ -1,4 +1,7 @@
 🚀 ICT ACADEMY
+<p align="center">   <a href="https://ictacademy.uz/" target="_blank">     <img src="https://image.thum.io/get/width/1200/crop/800/https://ictacademy.uz/" width="100%" alt="ICT ACADEMY Official Website Preview" />   </a> </p>
+
+<p align="center">   <a href="https://ictacademy.uz/">     <img src="https://img.shields.io/badge/Visit%20Our%20Website-ictacademy.uz-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />   </a> </p>
 
 Empowering People Through Technology & Innovation
 
